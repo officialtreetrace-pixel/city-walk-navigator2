@@ -13,7 +13,7 @@ export default function HomePage() {
       <section className="hero" aria-labelledby="welcome">
         <p className="eyebrow">City Walk Abuja</p>
         <h1 id="welcome" className="serif">Welcome to City Walk, {user.name.split(' ')[0]}</h1>
-        <p>22 minutes from the international airport and 15 from Abuja City Centre. Plan your day, ride the shuttle and explore.</p>
+        <p>22 minutes from the international airport and 15 from Abuja City Centre. Plan your day, ride the shuttle and explore. </p>
         <div className="row">
           <Link className="btn btn-gold" to="/shuttle">Book a shuttle</Link>
           <Link className="btn btn-outline" to="/explore">Explore places</Link>

@@ -5,7 +5,7 @@ export const CATEGORIES = ['Landmark', 'Entertainment', 'Business', 'Culture', '
 
 export const PLACES = [
   { id: 'experience-centre', name: 'The Experience Centre', category: 'Culture', image: 'experience', coords: at(0.002, -0.003),
-    description: 'A contemporary interpretation of Nigerian architecture, with outdoor terraces and lounge spaces. The welcome point for visitors.' },
+    description: 'A contemporary interpretation of Nigerian architecture, with outdoor terraces and lounge spaces. The welcome point for visitors. ' },
   { id: 'indoor-arena', name: "Africa's Largest Indoor Arena", category: 'Entertainment', image: 'arena', coords: at(0.006, -0.006),
     description: 'A glowing, woven-façade venue for live events, sport and shows, inspired by traditional Nigerian craft.' },
   { id: 'tallest-tower', name: "Africa's Tallest Tower", category: 'Landmark', image: 'welcome', coords: at(0.004, 0.004),
